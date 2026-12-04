@@ -112,4 +112,7 @@ Developed by: Rajan Robotics
 Category: ESP32 | IoT | Embedded Systems
 Hardware: ESP32 DevKit V1
 
+
+![ESP32 Temperature and Humidity Monitoring](ESP32_Temperature_Humidity_Monitoring.png)
+
 Vision to Reality – Rajan Robotics
